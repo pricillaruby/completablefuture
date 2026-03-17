@@ -1,0 +1,13 @@
+   Method                   Use                      WhenReturns
+supplyAsync() -> Start async task with result -> CompletableFuture<T>
+runAsync() -> Start async task, no result -> CompletableFuture<Void>
+thenApply() -> Transform result -> CompletableFuture<U>
+thenAccept() -> Consume result, no return -> CompletableFuture<Void>
+thenCompose() -> Chain dependent async tasks -> CompletableFuture<U>
+thenCombine() -> Combine 2 independent tasks -> CompletableFuture<U>
+allOf() -> Wait for ALL tasks -> CompletableFuture<Void>
+anyOf() -> Use FIRST completed task -> CompletableFuture<Object>
+exceptionally() -> Handle errors with fallback -> CompletableFuture<T>
+handle() -> Handle success + error together -> CompletableFuture<U>
+join() -> Wait & get result (no checked exception)T
+get() -> Wait & get result (throws exception)T
